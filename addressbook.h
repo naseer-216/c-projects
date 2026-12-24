@@ -6,6 +6,8 @@
 struct Contact{
     char name[50];
     char phone[15];
+
+    
     char email[50];
 };
 
